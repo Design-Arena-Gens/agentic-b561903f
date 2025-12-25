@@ -1,0 +1,56 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 224 47% 7%;
+  --foreground: 220 60% 96%;
+  --card: 226 44% 12%;
+  --card-foreground: 217 52% 94%;
+  --muted: 223 20% 19%;
+  --muted-foreground: 214 20% 78%;
+  --accent: 204 88% 60%;
+  --accent-foreground: 215 32% 96%;
+  --primary: 280 98% 72%;
+  --primary-foreground: 272 20% 18%;
+}
+
+body {
+  @apply bg-[hsl(var(--background))] text-[hsl(var(--foreground))] min-h-screen antialiased;
+  background-image: linear-gradient(
+      120deg,
+      rgba(92, 112, 255, 0.12) 0%,
+      rgba(173, 24, 255, 0.08) 45%,
+      rgba(19, 138, 255, 0.08) 100%
+    ),
+    radial-gradient(circle at 25% 25%, rgba(255, 255, 255, 0.08) 0, rgba(0, 0, 0, 0) 60%),
+    radial-gradient(circle at 75% 75%, rgba(255, 255, 255, 0.1) 0, rgba(0, 0, 0, 0) 55%);
+  background-attachment: fixed;
+}
+
+.glass-card {
+  backdrop-filter: blur(18px);
+  background: rgba(19, 22, 40, 0.58);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow:
+    0 30px 50px rgba(10, 10, 15, 0.5),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.04);
+}
+
+.custom-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 255, 255, 0.2) transparent;
+}
+
+.custom-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+
+.custom-scroll::-webkit-scrollbar-thumb {
+  background-color: rgba(255, 255, 255, 0.2);
+  border-radius: 999px;
+}
+
+.custom-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
